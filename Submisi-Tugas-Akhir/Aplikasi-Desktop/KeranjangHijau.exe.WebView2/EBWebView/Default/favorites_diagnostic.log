@@ -7,3 +7,13 @@
 2026-11-28 16:21:23.913: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-28 16:21:23.913: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-28 16:21:59.354: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-29 12:06:21.697: [INFO] CurrentProfilePath: D:\Documents\Sanyoto TI\Kuliah\Semester 5\Junior Project\KeranjangHijau\Submisi-Tugas-Akhir\Aplikasi-Desktop\KeranjangHijau.exe.WebView2\EBWebView\Default
+2026-11-29 12:06:21.697: [INFO] Profiles total count: 1
+2026-11-29 12:06:21.697: [INFO] Profile: name=Profile 1 path=D:\Documents\Sanyoto TI\Kuliah\Semester 5\Junior Project\KeranjangHijau\Submisi-Tugas-Akhir\Aplikasi-Desktop\KeranjangHijau.exe.WebView2\EBWebView\Default lastActive=2026-11-28T16:21:24.044Z
+2026-11-29 12:06:21.697: [INFO] LastUsedProfileDir: D:\Documents\Sanyoto TI\Kuliah\Semester 5\Junior Project\KeranjangHijau\Submisi-Tugas-Akhir\Aplikasi-Desktop\KeranjangHijau.exe.WebView2\EBWebView\Default
+2026-11-29 12:06:21.697: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Documents\Sanyoto TI\Kuliah\Semester 5\Junior Project\KeranjangHijau\Submisi-Tugas-Akhir\Aplikasi-Desktop\KeranjangHijau.exe.WebView2\EBWebView\Default lastActive=2026-11-28T16:21:24.044Z
+2026-11-29 12:06:21.697: [INFO] OnDoneLoading sync enabled: 0
+2026-11-29 12:06:21.697: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-29 12:06:21.697: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-29 12:06:21.697: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-29 12:07:38.124: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
